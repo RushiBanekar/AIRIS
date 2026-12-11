@@ -1,0 +1,13 @@
+# Local secrets - keep API keys out of the repo
+.env
+.env.*
+session.json
+users.json
+auth.kv
+
+# Python cache
+__pycache__/
+*.pyc
+
+# IDE
+.idea/
